@@ -134,9 +134,13 @@ Team Members: [1)SUKANYA YARNAL
 3)NIDHI C
 4)ARPITA N
 5)VAISHNAVI K]
+ REFER THE BELOW GIVEN PPT FOR MORE INFORMATION 
+ 
+ 
 
 Institution: [KLE TECHNOLOGICAL UNIVERSITY (FORMERLY CALLED AS BVBCET) HUBBALLI]
 
 ---
 
 AquaSense – Making Irrigation Water Quality Information Accessible to Every Farmer.
+
