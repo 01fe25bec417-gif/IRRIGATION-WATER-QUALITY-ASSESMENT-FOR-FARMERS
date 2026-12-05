@@ -129,9 +129,13 @@ No hardware performance or accuracy results are claimed at this stage.
 Project: AquaSense
 Competition: Make for Belagavi
 
-Team Members: [Add all team members]
+Team Members: [1)SUKANYA YARNAL
+2)NANDINI J
+3)NIDHI C
+4)ARPITA N
+5)VAISHNAVI K]
 
-Institution: [Add college name]
+Institution: [KLE TECHNOLOGICAL UNIVERSITY (FORMERLY CALLED AS BVBCET) HUBBALLI]
 
 ---
 
